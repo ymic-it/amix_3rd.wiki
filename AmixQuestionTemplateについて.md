@@ -14,7 +14,7 @@ Dumpの作り方は後述しますが、入力側はエクセルに書いても�
 - text
   - 問題本文 変な特殊文字は殺しておく
 - correct
-  - 正答 1がTrueで０がFalse
+  - 正答 1がTrue（正解）で０がFalse（不正解）
 - commentary
   - 解説文 Textと同じく特殊文字は入れない
 - genre 
